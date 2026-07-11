@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Khizana — Design Wardrobes. Win Clients. In Minutes.</title>
+<meta name="description" content="Khizana is the Smart Design Platform for wardrobe workshops across the UAE &amp; GCC. Measure, generate, customize, present and get client approval — all in one workflow." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============ CUSTOM CURSOR GLOW (decorative, desktop only) ============ -->
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo" aria-label="Khizana home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="28" height="28" fill="none">
+          <rect x="2" y="2" width="24" height="24" rx="6" stroke="url(#navGrad)" stroke-width="2"/>
+          <line x1="14" y1="2" x2="14" y2="26" stroke="url(#navGrad)" stroke-width="2"/>
+          <defs>
+            <linearGradient id="navGrad" x1="2" y1="2" x2="26" y2="26" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#7C6CFF"/>
+              <stop offset="1" stop-color="#4F8CFF"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <span class="logo-word">Khizana</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#workflow">Workflow</a>
+      <a href="#why">Why Khizana</a>
+      <a href="#trust">Customers</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#pricing" class="btn btn-ghost">Sign in</a>
+      <a href="#cta" class="btn btn-primary btn-sm">
+        <span>Start free</span>
+      </a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="nav-mobile" id="navMobile">
+    <a href="#workflow">Workflow</a>
+    <a href="#why">Why Khizana</a>
+    <a href="#trust">Customers</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#cta" class="btn btn-primary">Start free</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-inner">
+      <p class="eyebrow reveal" data-reveal>
+        <span class="eyebrow-dot"></span> Smart Design Platform for UAE &amp; GCC workshops
+      </p>
+
+      <h1 class="hero-title reveal" data-reveal>
+        Design wardrobes.<br>
+        <span class="grad-text">Win clients.</span><br>
+        In minutes.
+      </h1>
+
+      <p class="hero-sub reveal" data-reveal>
+        Khizana turns measurements into a finished, client-ready proposal — layout, 3D visuals and quotation included. No more sketches. No more waiting.
+      </p>
+
+      <div class="hero-actions reveal" data-reveal>
+        <a href="#cta" class="btn btn-primary btn-lg">
+          <span>Start designing free</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="btn btn-secondary btn-lg" id="watchDemoBtn">
+          <span class="play-ring"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor"><path d="M1 0.5 9 5 1 9.5Z"/></svg></span>
+          Watch demo
+        </button>
+      </div>
+
+      <!-- Signature visual: blueprint -> render transformation -->
+      <div class="hero-stage reveal" data-reveal>
+        <div class="hero-stage-glow" aria-hidden="true"></div>
+
+        <div class="stage-card" id="stageCard">
+          <div class="stage-toolbar">
+            <div class="stage-dots"><span></span><span></span><span></span></div>
+            <div class="stage-tabs">
+              <button class="stage-tab is-active" data-mode="blueprint">Measure</button>
+              <button class="stage-tab" data-mode="render">Generate</button>
+            </div>
+            <span class="stage-project">Project — Al Barsha Villa, Majlis Wardrobe</span>
+          </div>
+
+          <div class="stage-canvas" id="stageCanvas">
+
+            <!-- Blueprint layer -->
+            <svg class="stage-layer stage-blueprint" viewBox="0 0 900 460" aria-hidden="true">
+              <defs>
+                <pattern id="gridPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+                  <path d="M24 0H0V24" fill="none" stroke="rgba(108,140,255,0.14)" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="900" height="460" fill="url(#gridPattern)"/>
+              <rect x="220" y="90" width="460" height="280" fill="none" stroke="#6C8CFF" stroke-width="2" stroke-dasharray="6 5"/>
+              <line x1="220" y1="90" x2="450" y2="90" stroke="#C08552" stroke-width="1.5"/>
+              <line x1="220" y1="70" x2="220" y2="110" stroke="#C08552" stroke-width="1.5"/>
+              <line x1="450" y1="70" x2="450" y2="110" stroke="#C08552" stroke-width="1.5"/>
+              <text x="300" y="65" fill="#D9B48C" font-family="IBM Plex Mono, monospace" font-size="14">2400 mm</text>
+
+              <line x1="700" y1="90" x2="700" y2="370" stroke="#C08552" stroke-width="1.5"/>
+              <line x1="680" y1="90" x2="720" y2="90" stroke="#C08552" stroke-width="1.5"/>
+              <line x1="680" y1="370" x2="720" y2="370" stroke="#C08552" stroke-width="1.5"/>
+              <text x="715" y="235" fill="#D9B48C" font-family="IBM Plex Mono, monospace" font-size="14" transform="rotate(90 715 235)">2100 mm</text>
+
+              <line x1="300" y1="90" x2="300" y2="370" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+              <line x1="380" y1="90" x2="380" y2="370" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+              <line x1="460" y1="90" x2="460" y2="370" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+              <line x1="540" y1="90" x2="540" y2="370" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+              <line x1="620" y1="90" x2="620" y2="370" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+
+              <circle cx="220" cy="90" r="3" fill="#6C8CFF"/>
+              <circle cx="680" cy="90" r="3" fill="#6C8CFF"/>
+              <circle cx="220" cy="370" r="3" fill="#6C8CFF"/>
+              <circle cx="680" cy="370" r="3" fill="#6C8CFF"/>
+            </svg>
+
+            <!-- Render layer -->
+            <div class="stage-layer stage-render">
+              <div class="wardrobe-render">
+                <div class="wr-door wr-door-1"><span class="wr-handle"></span></div>
+                <div class="wr-door wr-door-2"><span class="wr-handle"></span></div>
+                <div class="wr-door wr-door-3"><span class="wr-handle"></span></div>
+                <div class="wr-shelf"></div>
+              </div>
+              <div class="wr-swatches">
+                <span style="--sw:#8C6A46"></span>
+                <span style="--sw:#D8CFC0"></span>
+                <span style="--sw:#3B3F4A"></span>
+                <span style="--sw:#B98E5A"></span>
+              </div>
+            </div>
+
+            <!-- Floating chips -->
+            <div class="float-chip chip-quote">
+              <span class="chip-label">Quotation</span>
+              <span class="chip-value">AED 8,420</span>
+            </div>
+            <div class="float-chip chip-status">
+              <span class="dot dot-live"></span> Client viewing proposal
+            </div>
+            <div class="float-chip chip-approve">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7.2 5.5 10 11.5 3.5" stroke="#3DDC97" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Approved by client
+            </div>
+          </div>
+        </div>
+
+        <p class="stage-caption">From site measurement to a client-ready render — automatically.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOGO / TRUST STRIP ============ -->
+  <section class="marquee-section reveal" data-reveal>
+    <p class="marquee-label">Trusted by workshops &amp; fabricators across the Emirates</p>
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>Al Noor Interiors</span><span>Danah Joinery</span><span>Falcon Wardrobes</span><span>Marina Fit-Out Co.</span><span>Gulf Cabinetry</span><span>Reem Woodworks</span><span>Al Noor Interiors</span><span>Danah Joinery</span><span>Falcon Wardrobes</span><span>Marina Fit-Out Co.</span><span>Gulf Cabinetry</span><span>Reem Woodworks</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BEFORE / AFTER ============ -->
+  <section class="transform-section">
+    <div class="section-inner">
+      <p class="eyebrow reveal" data-reveal><span class="eyebrow-dot"></span> The transformation</p>
+      <h2 class="section-title reveal" data-reveal>One workflow used to take <span class="grad-text">days.</span><br>Now it takes minutes.</h2>
+
+      <div class="transform-grid reveal" data-reveal>
+        <div class="transform-col transform-old">
+          <span class="transform-tag">Old workflow</span>
+          <ol class="transform-chain">
+            <li>Measure</li>
+            <li>Manual sketches</li>
+            <li>Waiting for a designer</li>
+            <li>Scattered WhatsApp threads</li>
+            <li>Multiple revisions</li>
+            <li>Separate quotation</li>
+          </ol>
+          <p class="transform-time">Typical turnaround: <strong>3–7 days</strong></p>
+        </div>
+
+        <div class="transform-arrow" aria-hidden="true">
+          <svg width="40" height="24" viewBox="0 0 40 24" fill="none"><path d="M0 12h36M26 2l12 10-12 10" stroke="url(#arrowGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="arrowGrad" x1="0" y1="12" x2="40" y2="12"><stop stop-color="#4F8CFF"/><stop offset="1" stop-color="#7C6CFF"/></linearGradient></defs></svg>
+        </div>
+
+        <div class="transform-col transform-new">
+          <span class="transform-tag transform-tag-accent">Khizana workflow</span>
+          <ol class="transform-chain transform-chain-accent">
+            <li>Measure</li>
+            <li>Generate</li>
+            <li>Customize</li>
+            <li>Present</li>
+            <li>Approve</li>
+          </ol>
+          <p class="transform-time">Typical turnaround: <strong class="grad-text">under 20 minutes</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCT STORY / WORKFLOW ============ -->
+  <section class="workflow" id="workflow">
+    <div class="section-inner">
+      <p class="eyebrow reveal" data-reveal><span class="eyebrow-dot"></span> The product story</p>
+      <h2 class="section-title reveal" data-reveal>Every project, <span class="grad-text">one continuous flow.</span></h2>
+      <p class="section-sub reveal" data-reveal>Seven steps. Zero handoffs. Everything a workshop needs, from first visit to signed approval.</p>
+    </div>
+
+    <div class="workflow-rail" id="workflowRail">
+      <!-- progress line -->
+      <div class="rail-track" aria-hidden="true"><div class="rail-progress" id="railProgress"></div></div>
+
+      <div class="workflow-steps">
+
+        <article class="wf-step reveal" data-reveal data-step="01">
+          <div class="wf-visual">
+            <div class="wf-mock wf-mock-measure">
+              <div class="mock-room">
+                <span class="mock-dim mock-dim-w">4200 mm</span>
+                <span class="mock-dim mock-dim-h">2400 mm</span>
+                <div class="mock-corner tl"></div><div class="mock-corner tr"></div>
+                <div class="mock-corner bl"></div><div class="mock-corner br"></div>
+              </div>
+            </div>
+          </div>
+          <div class="wf-copy">
+            <span class="wf-num">01 / Measure</span>
+            <h3>Capture the room once</h3>
+            <p>Enter wall dimensions, obstacles and openings on site. Khizana keeps every measurement tied to the project — no separate notebook, no lost paper sketch.</p>
+          </div>
+        </article>
+
+        <article class="wf-step reveal" data-reveal data-step="02">
+          <div class="wf-visual">
+            <div class="wf-mock wf-mock-generate">
+              <div class="mock-layout-grid">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="mock-generate-badge">Layout generated</div>
+            </div>
+          </div>
+          <div class="wf-copy">
+            <span class="wf-num">02 / Generate</span>
+            <h3>Instant wardrobe layouts</h3>
+            <p>Khizana proposes buildable layouts from the room dimensions in seconds — internal sections, shelving and hanging space sized correctly from the start.</p>
+          </div>
+        </article>
+
+        <article class="wf-step reveal" data-reveal data-step="03">
+          <div class="wf-visual">
+            <div class="wf-mock wf-mock-customize">
+              <div class="mock-panel-row">
+                <span class="mock-panel" style="--c:#8C6A46"></span>
+                <span class="mock-panel" style="--c:#D8CFC0"></span>
+                <span class="mock-panel is-active" style="--c:#3B3F4A"></span>
+                <span class="mock-panel" style="--c:#B98E5A"></span>
+              </div>
+              <div class="mock-option-list">
+                <span>Door style</span><span>Interior finish</span><span>Handles</span>
+              </div>
+            </div>
+          </div>
+          <div class="wf-copy">
+            <span class="wf-num">03 / Customize</span>
+            <h3>Doors, materials, colours</h3>
+            <p>Swap finishes, door styles and interior fittings in real time. Every change updates the visual and the price together — nothing to recalculate by hand.</p>
+          </div>
+        </article>
+
+        <article class="wf-step reveal" data-reveal data-step="04">
+          <div class="wf-visual">
+            <div class="wf-mock wf-mock-present">
+              <div class="mock-3d">
+                <div class="mock-3d-face front"></div>
+                <div class="mock-3d-face side"></div>
+                <div class="mock-3d-face top"></div>
+              </div>
+              <span class="mock-360">360°</span>
+            </div>
+          </div>
+          <div class="wf-copy">
+            <span class="wf-num">04 / Present</span>
+            <h3>A proposal clients understand</h3>
+            <p>Show a realistic 3D visualization instead of a flat sketch. Clients see exactly what they're approving — fewer misunderstandings, fewer revisions.</p>
+          </div>
+        </article>
+
+        <article class="wf-step reveal" data-reveal data-step="05">
+          <div class="wf-visual">
+            <div class="wf-mock wf-mock-quote">
+              <div class="mock-invoice">
+                <div class="mock-invoice-row"><span>Carcass &amp; doors</span><span>AED 5,120</span></div>
+                <div class="mock-invoice-row"><span>Interior fittings</span><span>AED 1,860</span></div>
+                <div class="mock-invoice-row"><span>Installation</span><span>AED 1,440</span></div>
+                <div class="mock-invoice-total"><span>Total</span><span>AED 8,420</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="wf-copy">
+            <span class="wf-num">05 / Quotation</span>
+            <h3>Pricing, calculated automatically</h3>
+            <p>Materials, hardware and labour price themselves as the design is built. Send an accurate quotation the moment the design is ready — not a day later.</p>
+          </div>
+        </article>
+
+        <article class="wf-step reveal" data-reveal data-step="06">
+          <div class="wf-visual">
+            <div class="wf-mock wf-mock-share">
+              <div class="mock-phone">
+                <div class="mock-bubble mock-bubble-out">Here's your wardrobe proposal 👇</div>
+                <div class="mock-bubble mock-bubble-link">khizana.io/p/al-barsha-01</div>
+              </div>
+            </div>
+          </div>
+          <div class="wf-copy">
+            <span class="wf-num">06 / Share</span>
+            <h3>One link, sent anywhere</h3>
+            <p>Share the proposal by WhatsApp or a private client link. No PDFs to compress, no files that go missing in a long chat thread.</p>
+          </div>
+        </article>
+
+        <article class="wf-step reveal" data-reveal data-step="07">
+          <div class="wf-visual">
+            <div class="wf-mock wf-mock-approve">
+              <div class="mock-approve-card">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="#3DDC97" stroke-width="1.6"/><path d="M8 14.5 12 18.5 20 9.5" stroke="#3DDC97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Approved &amp; ready for production</span>
+              </div>
+              <div class="mock-doc-stack"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div class="wf-copy">
+            <span class="wf-num">07 / Approval &amp; documents</span>
+            <h3>Straight to the workshop floor</h3>
+            <p>A digital approval closes the loop, and cut lists plus workshop documents generate automatically — ready for production the same day.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY KHIZANA ============ -->
+  <section class="why" id="why">
+    <div class="section-inner">
+      <p class="eyebrow reveal" data-reveal><span class="eyebrow-dot"></span> Why workshops switch</p>
+      <h2 class="section-title reveal" data-reveal>Built for how <span class="grad-text">GCC workshops</span> actually work.</h2>
+
+      <div class="why-grid">
+        <div class="why-card reveal" data-reveal>
+          <div class="why-icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2v6M11 14v6M2 11h6M14 11h6" stroke="#7C6CFF" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3>Hours saved, every project</h3>
+          <p>Cut design and quotation time from days to minutes, without cutting corners on accuracy.</p>
+        </div>
+        <div class="why-card reveal" data-reveal>
+          <div class="why-icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="3" y="3" width="16" height="16" rx="4" stroke="#4F8CFF" stroke-width="1.8"/><path d="M7 11h8M7 15h5" stroke="#4F8CFF" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+          <h3>Presentations that win</h3>
+          <p>A polished 3D proposal reads as professional the moment a client opens it — no more rough sketches.</p>
+        </div>
+        <div class="why-card reveal" data-reveal>
+          <div class="why-icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M4 18V9l7-5 7 5v9" stroke="#C08552" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 18v-6h4v6" stroke="#C08552" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+          <h3>Built for UAE &amp; GCC</h3>
+          <p>Pricing in AED, materials and finishes sourced locally, and workflows shaped around how regional workshops actually price and produce.</p>
+        </div>
+        <div class="why-card reveal" data-reveal>
+          <div class="why-icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="8" stroke="#3DDC97" stroke-width="1.8"/><path d="M8 11.3 10 13.3 14.5 8.8" stroke="#3DDC97" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Faster approvals</h3>
+          <p>Clients approve on the same link they were sent — no waiting on a printed signature or a follow-up call.</p>
+        </div>
+        <div class="why-card reveal" data-reveal>
+          <div class="why-icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 17 8 6l4 8 3-5 4 8" stroke="#7C6CFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>One workflow, not five tools</h3>
+          <p>Measurement, design, pricing, sharing and approval live in a single project — nothing to reconcile across apps.</p>
+        </div>
+        <div class="why-card reveal" data-reveal>
+          <div class="why-icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="3" y="5" width="16" height="13" rx="2" stroke="#4F8CFF" stroke-width="1.8"/><path d="M3 9h16" stroke="#4F8CFF" stroke-width="1.8"/></svg></div>
+          <h3>Production-ready documents</h3>
+          <p>Approved designs generate cut lists and workshop documents automatically, so the floor gets exactly what was approved.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST / STATS / TESTIMONIALS ============ -->
+  <section class="trust" id="trust">
+    <div class="section-inner">
+      <div class="stats-row reveal" data-reveal>
+        <div class="stat">
+          <span class="stat-num" data-count="4200">0</span><span class="stat-suffix">+</span>
+          <p>Wardrobe designs generated</p>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="86">0</span><span class="stat-suffix">%</span>
+          <p>Faster quotation turnaround</p>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="120">0</span><span class="stat-suffix">+</span>
+          <p>Workshops across the GCC</p>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="2.4">0</span><span class="stat-suffix">x</span>
+          <p>Higher client approval rate</p>
+        </div>
+      </div>
+
+      <div class="testimonial-grid">
+        <blockquote class="testimonial reveal" data-reveal>
+          <p>“We used to redraw a proposal three times before a client signed off. With Khizana it's one link, one approval, done.”</p>
+          <footer><span class="t-name">Workshop Owner</span><span class="t-role">Fit-out &amp; joinery, Dubai</span></footer>
+        </blockquote>
+        <blockquote class="testimonial reveal" data-reveal>
+          <p>“The quotation used to take our team half a day. Now it's ready the moment the design is finished.”</p>
+          <footer><span class="t-name">Operations Manager</span><span class="t-role">Carpentry workshop, Sharjah</span></footer>
+        </blockquote>
+        <blockquote class="testimonial reveal" data-reveal>
+          <p>“Clients take us more seriously now. A 3D proposal just looks like a bigger company than we are.”</p>
+          <footer><span class="t-name">Sales Lead</span><span class="t-role">Fabrication studio, Abu Dhabi</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING ============ -->
+  <section class="pricing" id="pricing">
+    <div class="section-inner">
+      <p class="eyebrow reveal" data-reveal><span class="eyebrow-dot"></span> Pricing</p>
+      <h2 class="section-title reveal" data-reveal>Start free. Scale with <span class="grad-text">your workshop.</span></h2>
+
+      <div class="billing-toggle reveal" data-reveal>
+        <span class="billing-label is-active" data-billing="monthly">Monthly</span>
+        <button class="toggle-switch" id="billingSwitch" role="switch" aria-checked="false" aria-label="Toggle annual billing">
+          <span class="toggle-knob"></span>
+        </button>
+        <span class="billing-label" data-billing="annual">Annual <em>save 20%</em></span>
+      </div>
+
+      <div class="pricing-grid reveal" data-reveal>
+
+        <div class="price-card">
+          <h3>Free</h3>
+          <p class="price-desc">Try the full workflow on one project.</p>
+          <p class="price-amount"><span class="amount">AED 0</span><span class="period">/mo</span></p>
+          <ul class="price-features">
+            <li>1 active project</li>
+            <li>Manual measurement entry</li>
+            <li>Basic layout generation</li>
+            <li>Watermarked proposals</li>
+          </ul>
+          <a href="#" class="btn btn-secondary btn-block">Get started</a>
+        </div>
+
+        <div class="price-card">
+          <h3>Starter</h3>
+          <p class="price-desc">For a single workshop team getting organized.</p>
+          <p class="price-amount"><span class="amount" data-monthly="149" data-annual="119">AED 149</span><span class="period">/mo</span></p>
+          <ul class="price-features">
+            <li>10 active projects</li>
+            <li>3D visualization</li>
+            <li>Automatic quotation</li>
+            <li>WhatsApp sharing</li>
+          </ul>
+          <a href="#" class="btn btn-secondary btn-block">Get started</a>
+        </div>
+
+        <div class="price-card price-card-featured">
+          <span class="price-badge">Most popular</span>
+          <h3>Pro</h3>
+          <p class="price-desc">For growing workshops closing more deals.</p>
+          <p class="price-amount"><span class="amount" data-monthly="349" data-annual="279">AED 349</span><span class="period">/mo</span></p>
+          <ul class="price-features">
+            <li>Unlimited projects</li>
+            <li>Advanced customization &amp; finishes</li>
+            <li>Client approval workflow</li>
+            <li>Workshop documents &amp; cut lists</li>
+            <li>Priority support</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-block">Start free trial</a>
+        </div>
+
+        <div class="price-card">
+          <h3>Enterprise</h3>
+          <p class="price-desc">For multi-branch operations &amp; factories.</p>
+          <p class="price-amount"><span class="amount">Custom</span></p>
+          <ul class="price-features">
+            <li>Multiple branches &amp; teams</li>
+            <li>Custom material catalog</li>
+            <li>API &amp; integrations</li>
+            <li>Dedicated account manager</li>
+          </ul>
+          <a href="#" class="btn btn-secondary btn-block">Talk to sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="final-cta" id="cta">
+    <div class="final-cta-glow" aria-hidden="true"></div>
+    <div class="section-inner final-cta-inner reveal" data-reveal>
+      <h2>Start designing your<br><span class="grad-text">first wardrobe today.</span></h2>
+      <p>No credit card. No installation. Your first project is free.</p>
+      <div class="hero-actions">
+        <a href="#" class="btn btn-primary btn-lg">
+          <span>Start free</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#" class="btn btn-secondary btn-lg">Talk to sales</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <div class="footer-brand">
+      <a href="#top" class="nav-logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+            <rect x="2" y="2" width="24" height="24" rx="6" stroke="url(#footGrad)" stroke-width="2"/>
+            <line x1="14" y1="2" x2="14" y2="26" stroke="url(#footGrad)" stroke-width="2"/>
+            <defs><linearGradient id="footGrad" x1="2" y1="2" x2="26" y2="26"><stop stop-color="#7C6CFF"/><stop offset="1" stop-color="#4F8CFF"/></linearGradient></defs>
+          </svg>
+        </span>
+        <span class="logo-word">Khizana</span>
+      </a>
+      <p>The Smart Design Platform for wardrobe workshops across the UAE &amp; GCC.</p>
+    </div>
+
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#workflow">Workflow</a>
+        <a href="#why">Why Khizana</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#trust">Customers</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Khizana. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ============ DEMO MODAL ============ -->
+<div class="modal" id="demoModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-label="Product demo">
+    <button class="modal-close" data-close-modal aria-label="Close demo">×</button>
+    <div class="modal-body">
+      <span class="modal-eyebrow">Product walkthrough</span>
+      <h3>Measure → Generate → Present → Approve</h3>
+      <div class="modal-scene">
+        <div class="modal-scene-fill" id="modalSceneFill"></div>
+      </div>
+      <p id="modalCaption">Capturing room measurements…</p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
